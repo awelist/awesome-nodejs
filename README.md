@@ -37,6 +37,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Node.js GitHub Repository](https://github.com/nodejs/node)** - The Node.js GitHub repository.
 - **[Node.js API Documentation](https://nodejs.org/api/)** - Official API documentation for Node.js.
 - **[npm (Node Package Manager)](https://www.npmjs.com/)** - The default package manager for Node.js.
+- **[Node.js Support Dates](https://versiondude.net/support/nodejs)** - Release lines, LTS status, and end-of-life dates for every Node.js version, sourced from endoflife.date.
 
 ## Frameworks
 
